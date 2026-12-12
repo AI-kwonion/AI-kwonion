@@ -28,19 +28,19 @@
 </td><td valign="top" width="34%">
 
 ### 블로그 새 글
-[동탄 여울공원 삼배체굴 + 맥주 굴맥 맛집 서킷, 개굴개굴 (굴이 개 맛있다는 뜻)](https://blog.naver.com/doctoronion/224512321724) - 12-11
+[SSS급 개발자도 코드 상하차뜁니다](https://blog.naver.com/1026red/224513815426) - 12-12
 
-[대전 1박 2일 코스, 타슈 1시간 무료로 맛집 세 곳 잇기](https://blog.naver.com/doctoronion/224452541707) - 10-24
+[AIscream, 호-달달AI를 시작합니다](https://blog.naver.com/1026red/224513766893) - 12-12
 
-[대전 소국밥 태평소국밥, 특으로 시켰더니 고기가 한가득](https://blog.naver.com/doctoronion/224452532332) - 10-24
+[꿈꾸던 어른이 되었나요 - 26.11](https://blog.naver.com/1026red/224487098325) - 11-22
 
-[대전 두부두루치기 진로집, 칼국수 사리 다음엔 공기밥까지 비벼](https://blog.naver.com/doctoronion/224452517784) - 10-24
+[한참은 지나가버린 대전여행](https://blog.naver.com/1026red/224486189863) - 11-21
 
-[대전 마제소바 개찐맛집 라멘 오오타](https://blog.naver.com/doctoronion/224452508757) - 10-24
+[권위의 종말](https://blog.naver.com/1026red/224485760409) - 11-21
 
-[동탄 여울공원 러닝 후 스탠딩 생맥주 서킷, 오늘 당장 한 잔 해야 함](https://blog.naver.com/doctoronion/224441923734) - 10-14
+[고성 수제버거 어글리패티 봉포본점, 월간 햄버거](https://blog.naver.com/1026red/224422010480) - 09-24
 
-[더 보기](https://blog.naver.com/doctoronion)
+[더 보기](https://blog.naver.com/1026red)
 </td><td valign="top" width="33%">
 
 ### 이번 주 작업
@@ -48,4 +48,4 @@
 - 커밋 7건 · 마지막 12-12
 </td></tr></table>
 
-<sub>매일 자동 갱신 · 마지막 갱신 2026-12-12 23:22 KST · GitHub Actions</sub>
+<sub>매일 자동 갱신 · 마지막 갱신 2026-12-12 23:27 KST · GitHub Actions</sub>
