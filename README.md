@@ -8,17 +8,23 @@
 <table><tr><td valign="top" width="33%">
 
 ### 만든 것
-**다이어트 앱** `live`<br>사진 한 장으로 먹은 것과 운동을 기록하는 다이어트 앱
+**다이어트 앱** `live`
+- 사진 한 장으로 먹은 것과 운동을 기록하는 다이어트 앱
 
-**쩝쩝지도 블로그** `live`<br>블로그 글 초안 원고 자동화
+**블로그 글 작성** `live`
+- 블로그 글 초안 원고 자동화
 
-**악보 키 바꾸기** `live`<br>악보 사진을 원하는 키로 옮겨 주는 도구
+**악보 키 바꾸기** `live`
+- 악보 사진을 원하는 키로 옮겨 주는 도구
 
-**설교 쇼츠** `live`<br>설교 영상을 30초 쇼츠로 자르는 자동화
+**설교 쇼츠** `live`
+- 설교 영상을 30초 쇼츠로 자르는 자동화
 
-**구슬 핀볼** `live`<br>구슬 핀볼 추첨 게임 (오픈소스 포크, 맵 22개 추가)
+**구슬 핀볼** `live`
+- 구슬 핀볼 추첨 게임 (오픈소스 포크, 맵 22개 추가)
 
-**독서 토론** `live`<br>질문만 하는 독서 토론 AI 동반자
+**독서 토론** `live`
+- 질문만 하는 독서 토론 AI 동반자
 </td><td valign="top" width="34%">
 
 ### 블로그 새 글
@@ -38,17 +44,8 @@
 </td><td valign="top" width="33%">
 
 ### 이번 주 작업
-**다이어트 앱** standalone tech confirmed (stage 4) with security and cost review - 12-12
-
-**다이어트 앱** standalone mockup confirmed (stage 3), open tech questions - 12-12
-
-**다이어트 앱** standalone user flow (stage 2 confirmed) - 12-12
-
-**다이어트 앱** standalone PRD (stage 0.5 grill + stage 1 confirmed) - 12-12
-
-**다이어트 앱** confirm standalone seed (real app, bring-your-own-key photo reading) - 12-12
-
-**다이어트 앱** standalone seed draft; drop a measured weight from detail_app - 12-12
+**다이어트 앱**
+- 커밋 7건 · 마지막 12-12
 </td></tr></table>
 
-<sub>매일 자동 갱신 · 마지막 갱신 2026-12-12 23:17 KST · GitHub Actions</sub>
+<sub>매일 자동 갱신 · 마지막 갱신 2026-12-12 23:22 KST · GitHub Actions</sub>
