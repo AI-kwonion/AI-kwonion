@@ -1,6 +1,6 @@
 <img src="img/intro.svg" width="100%" alt="Hi, I&#x27;m kwonion">
 
-[블로그](https://blog.naver.com/1026red) · [Tistory](https://scribblekwonion.tistory.com) · 📮 kwon.euihyun@gmail.com — 협업·협찬·채용 제안 환영
+[블로그](https://blog.naver.com/1026red) · 📮 kwon.euihyun@gmail.com — 협업·협찬·채용 제안 환영
 
 <img src="img/cards.svg" width="100%" alt="프로젝트 현황">
 <img src="img/activity.svg" width="100%" alt="활동과 분야별 비중">
@@ -48,4 +48,4 @@
 - 커밋 7건 · 마지막 12-12
 </td></tr></table>
 
-<sub>매일 자동 갱신 · 마지막 갱신 2026-12-12 23:27 KST · GitHub Actions</sub>
+<sub>매일 자동 갱신 · 마지막 갱신 2026-12-12 23:29 KST · GitHub Actions</sub>
