@@ -8,6 +8,9 @@
 <table><tr><td valign="top" width="33%">
 
 ### 만든 것
+**[데이트 위시리스트 ↗](https://date-wishlist.vercel.app)** `live`
+- 가고 싶은 곳을 모으고, 다녀오면 사진과 각자의 평가를 남기는 커플 앱
+
 **[다이어트 앱 ↗](https://diet-coach-kr.vercel.app)** `live`
 - 사진 한 장으로 먹은 것과 운동을 기록하는 다이어트 앱
 
@@ -44,8 +47,11 @@
 </td><td valign="top" width="33%">
 
 ### 이번 주 작업
+**데이트 위시리스트**
+- 커밋 31건 · 마지막 12-13
+
 **다이어트 앱**
-- 커밋 13건 · 마지막 12-13
+- 커밋 15건 · 마지막 12-13
 </td></tr></table>
 
-<sub>매일 자동 갱신 · 마지막 갱신 2026-12-13 14:02 KST · GitHub Actions</sub>
+<sub>매일 자동 갱신 · 마지막 갱신 2026-12-13 22:24 KST · GitHub Actions</sub>
