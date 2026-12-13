@@ -8,7 +8,7 @@
 <table><tr><td valign="top" width="33%">
 
 ### 만든 것
-**다이어트 앱** `live`
+**[다이어트 앱 ↗](https://diet-coach-kr.vercel.app)** `live`
 - 사진 한 장으로 먹은 것과 운동을 기록하는 다이어트 앱
 
 **블로그 글 작성** `live`
@@ -45,7 +45,7 @@
 
 ### 이번 주 작업
 **다이어트 앱**
-- 커밋 7건 · 마지막 12-12
+- 커밋 13건 · 마지막 12-13
 </td></tr></table>
 
-<sub>매일 자동 갱신 · 마지막 갱신 2026-12-12 23:29 KST · GitHub Actions</sub>
+<sub>매일 자동 갱신 · 마지막 갱신 2026-12-13 14:02 KST · GitHub Actions</sub>
