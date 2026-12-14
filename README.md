@@ -8,14 +8,14 @@
 <table><tr><td valign="top" width="33%">
 
 ### 만든 것
+**블로그 글 작성** `live`
+- 블로그 글 초안 원고 자동화
+
 **[데이트 위시리스트 ↗](https://date-wishlist.vercel.app)** `live`
 - 가고 싶은 곳을 모으고, 다녀오면 사진과 각자의 평가를 남기는 커플 앱
 
 **[다이어트 앱 ↗](https://diet-coach-kr.vercel.app)** `live`
 - 사진 한 장으로 먹은 것과 운동을 기록하는 다이어트 앱
-
-**블로그 글 작성** `live`
-- 블로그 글 초안 원고 자동화
 
 **악보 키 바꾸기** `live`
 - 악보 사진을 원하는 키로 옮겨 주는 도구
@@ -54,4 +54,4 @@
 - 커밋 15건 · 마지막 12-13
 </td></tr></table>
 
-<sub>매일 자동 갱신 · 마지막 갱신 2026-12-13 22:43 KST · GitHub Actions</sub>
+<sub>매일 자동 갱신 · 마지막 갱신 2026-12-14 23:41 KST · GitHub Actions</sub>
