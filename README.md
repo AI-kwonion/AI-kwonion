@@ -31,6 +31,8 @@
 </td><td valign="top" width="34%">
 
 ### 블로그 새 글
+[대유쾌 마운틴: 말해 Yes or No](https://blog.naver.com/1026red/224522577050) - 12-19
+
 [SSS급 개발자도 코드 상하차뜁니다](https://blog.naver.com/1026red/224513815426) - 12-12
 
 [AIscream, 호-달달AI를 시작합니다](https://blog.naver.com/1026red/224513766893) - 12-12
@@ -40,8 +42,6 @@
 [한참은 지나가버린 대전여행](https://blog.naver.com/1026red/224486189863) - 11-21
 
 [권위의 종말](https://blog.naver.com/1026red/224485760409) - 11-21
-
-[고성 수제버거 어글리패티 봉포본점, 월간 햄버거](https://blog.naver.com/1026red/224422010480) - 09-24
 
 [더 보기](https://blog.naver.com/1026red)
 </td><td valign="top" width="33%">
@@ -54,4 +54,4 @@
 - 커밋 15건 · 마지막 12-13
 </td></tr></table>
 
-<sub>매일 자동 갱신 · 마지막 갱신 2026-12-18 14:44 KST · GitHub Actions</sub>
+<sub>매일 자동 갱신 · 마지막 갱신 2026-12-19 14:34 KST · GitHub Actions</sub>
